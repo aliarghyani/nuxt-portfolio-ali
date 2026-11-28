@@ -5,9 +5,13 @@
 
 This is a fully customizable portfolio template built with [Nuxt.js](https://nuxtjs.org/) and [Tailwind CSS](https://tailwindcss.com/). Use it to showcase your work, testimonials and other information to your clients.
 
-## Demo
+## Portfolio
 
-You can see a live demo at [canvas.hrcd.fr](https://aliarghyani.vercel.app/).
+Earlier version of my portfolio.
+
+- [Current portfolio repository](https://github.com/aliarghyani/nuxt-portfolio)
+- [Live portfolio](https://aliarghyani.ir/)
+- [Persian portfolio](https://aliarghyani.ir/fa)
 
 
 ## Features
